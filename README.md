@@ -22,7 +22,7 @@ A browser-playable rhythm game written in C with [Raylib](https://www.raylib.com
 
 - **Language:** C
 - **Library:** Raylib
-- **Target:** WebAssembly (Emscripten, built via the POP toolchain)
+- **Target:** WebAssembly 
 - **Environment:** CSCT Cloud (Linux)
 
 ## Controls
