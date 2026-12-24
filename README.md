@@ -1,4 +1,4 @@
-# POP Raylib starter
+# Raylib C project
 
 Simple starter application in C.
 
