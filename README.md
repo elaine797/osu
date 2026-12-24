@@ -1,4 +1,4 @@
-# Osu!-Style Rhythm Game (Raylib C Project)
+# Osu! Rhythm Game (Raylib C Project)
 
 A browser-playable rhythm game written in C with [Raylib](https://www.raylib.com/) and compiled to WebAssembly.
 
